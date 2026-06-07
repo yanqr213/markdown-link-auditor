@@ -1,0 +1,36 @@
+{
+  "name": "markdown-link-auditor",
+  "version": "0.1.0",
+  "description": "Offline-first Node.js CLI for auditing Markdown links, anchors, headings, and doc hygiene.",
+  "type": "module",
+  "bin": {
+    "mlaudit": "./bin/mlaudit.js"
+  },
+  "exports": {
+    ".": "./lib/index.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check bin/mlaudit.js && node --check lib/index.js && node --check lib/auditor.js && node --check lib/config.js && node --check lib/ignore.js && node --check lib/markdown.js && node --check lib/reporters.js"
+  },
+  "keywords": [
+    "markdown",
+    "links",
+    "audit",
+    "docs",
+    "cli",
+    "ci"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
